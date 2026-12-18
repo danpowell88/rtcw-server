@@ -25,3 +25,8 @@ docker run -d --name rtcw -p 27960:27960/udp \
 | `START_MAP` | `mp_beach` | First map |
 | `MAXCLIENTS` | `16` | Player slots |
 | `EXTRA_ARGS` | | Extra `+set`/`+exec` arguments |
+
+## Which pk3 files to mount
+
+Retail 1.41 clients have `pak0.pk3`, `mp_pak0-5.pk3` and `mp_bin.pk3`; the Steam/GOG 1.42 release adds `mp_pakmaps0-6.pk3`. Don't add iortcw-only files such as `mp_bin0.pk3` or `*rend2_shaders0.pk3` to a pure server: every retail client would be asked to download them.
+
